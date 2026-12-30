@@ -38,6 +38,7 @@ export async function Navbar() {
         <NavLink href="/assets">Assets</NavLink>
         <NavLink href="/tickets">Tickets</NavLink>
         <NavLink href="/reports">Reports</NavLink>
+        <NavLink href="/inventory">Inventory</NavLink>
         <NavLink href="/kiosk">Kiosk</NavLink>
         <NavLink href="/accessories">Accessories</NavLink>
         {isAdmin && <AdminMenu />}
