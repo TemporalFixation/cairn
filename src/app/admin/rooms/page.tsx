@@ -7,7 +7,7 @@ import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import type { Room } from '@/types'
 
-const BUILDINGS = ['LPQ', 'MHS', 'BG', 'CC']
+const BUILDINGS = ['LPQ', 'MHS', 'BG', 'CC', 'OFFSITE']
 
 export default function RoomsAdminPage() {
   const [rooms, setRooms] = useState<Room[]>([])
