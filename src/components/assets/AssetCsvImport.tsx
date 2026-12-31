@@ -49,7 +49,7 @@ export function AssetCsvImport() {
           <p><span className="font-semibold text-foreground">Optional:</span>{' '}
             <span className="font-mono">condition, purchase_date, purchase_price, warranty_expiration, funding_source, notes</span>
           </p>
-          <p>Valid buildings: <span className="font-mono">LPQ, MHS, BG, CC</span> · Valid conditions: <span className="font-mono">New, Good, Fair, Poor</span></p>
+          <p>Valid buildings: <span className="font-mono">LPQ, MHS, BG, CC, OFFSITE</span> · Valid conditions: <span className="font-mono">New, Good, Fair, Poor</span></p>
           <p>Existing assets matched by serial number are updated, not duplicated.</p>
         </div>
       </div>
