@@ -5,7 +5,7 @@ const ACCESSORIES = ['Case', 'Power Cord', 'Stylus', 'Headphones', 'Mouse', 'Key
 const CONDITION_COLORS: Record<string, string> = {
   New: '#1C4E8A', Good: '#1A6B45', Fair: '#CD9A3B', Poor: '#BC1616',
 }
-const BUILDINGS = ['LPQ', 'MHS', 'BG', 'CC']
+const BUILDINGS = ['LPQ', 'MHS', 'BG', 'CC', 'OFFSITE']
 
 type Mode = 'checkout' | 'checkin' | 'enroll'
 const MODE_CONFIG: Record<Mode, { label: string; color: string; prompt: string; hint: string }> = {
