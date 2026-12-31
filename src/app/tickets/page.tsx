@@ -15,7 +15,7 @@ const STATUSES = [
   { value: 'Resolved', label: 'Resolved' },
   { value: 'Closed', label: 'Closed' },
 ]
-const BUILDINGS = ['', 'LPQ', 'MHS', 'BG', 'CC']
+const BUILDINGS = ['', 'LPQ', 'MHS', 'BG', 'CC', 'OFFSITE']
 
 export default function TicketsPage() {
   const router = useRouter()
