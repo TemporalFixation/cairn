@@ -5,7 +5,7 @@ import { Input } from '@/components/ui/input'
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select'
 import { Modal } from '@/components/shared/Modal'
 
-const BUILDINGS = ['LPQ', 'MHS', 'BG', 'CC']
+const BUILDINGS = ['LPQ', 'MHS', 'BG', 'CC', 'OFFSITE']
 const ACCESSORY_TYPES = ['Chromebook Charger', 'Laptop Charger']
 
 type Row = {
