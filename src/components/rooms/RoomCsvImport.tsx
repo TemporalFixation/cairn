@@ -46,7 +46,7 @@ export function RoomCsvImport({ onImported }: Props) {
       <div className="text-xs text-muted-foreground space-y-1">
         <p><span className="font-semibold text-foreground">Required:</span> <span className="font-mono">building, room_name</span></p>
         <p><span className="font-semibold text-foreground">Optional:</span> <span className="font-mono">responsible_person_name, responsible_person_email</span></p>
-        <p>Valid buildings: <span className="font-mono">LPQ, MHS, BG, CC</span></p>
+        <p>Valid buildings: <span className="font-mono">LPQ, MHS, BG, CC, OFFSITE</span></p>
       </div>
       <div className="flex gap-2">
         <Input type="file" accept=".csv" onChange={e => setFile(e.target.files?.[0] ?? null)} />
