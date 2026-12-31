@@ -6,7 +6,7 @@ import { BuildingRoomSelect } from '@/components/shared/BuildingRoomSelect'
 import { PersonSearch } from '@/components/shared/PersonSearch'
 import type { PersonSnapshot } from '@/types'
 
-const BUILDINGS = ['LPQ', 'MHS', 'BG', 'CC']
+const BUILDINGS = ['LPQ', 'MHS', 'BG', 'CC', 'OFFSITE']
 
 type Mode = 'building' | 'room' | 'person'
 type Props = { assetIds: string[]; open: boolean; onClose: () => void; onDone: () => void }
