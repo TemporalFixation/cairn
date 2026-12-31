@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react'
 import { Label } from '@/components/ui/label'
 import type { Room } from '@/types'
 
-const BUILDINGS = ['LPQ', 'MHS', 'BG', 'CC'] as const
+const BUILDINGS = ['LPQ', 'MHS', 'BG', 'CC', 'OFFSITE'] as const
 
 type Props = {
   buildingValue: string
