@@ -11,6 +11,7 @@ enum Building {
   MHS
   BG
   CC
+  OFFSITE
 }
 
 enum Condition {
